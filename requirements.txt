@@ -19,10 +19,6 @@ scikit-learn
 
  pillow
  
-
-
-
-
 matplotlib
 
 librosa
