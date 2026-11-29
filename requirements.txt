@@ -5,23 +5,21 @@ pandas
 # Face recognition
 scikit-learn
 # dlib instade using this 
- dlib-bin
+dlib-bin
 
  #dlib-20.0.0-cp313-cp313-win_amd64.whl
 
- git+https://github.com/ageitgey/face_recognition_models
- setuptools<70.0.0
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
 
- supabase
- bcrypt
+supabase
+bcrypt
 
- segno
+segno
 
- pillow
+pillow
  
 matplotlib
 
 librosa
-
 resemblyzer
-webrtcvad-wheels
